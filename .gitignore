@@ -1,4 +1,5 @@
 .DS_Store
+game_events.jsonl
 game_state.jsonl
 
 # Python-generated files
